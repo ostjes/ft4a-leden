@@ -1,5 +1,5 @@
 {
-  "version": "3.8.1",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/1ec129a7a4600e95b51ec64ce1668df48a78aa65/ft4a-leden.zip",
-  "notes": "Dagelijkse controle van ft4a.com (FT4A → Dagelijkse controle): pagina's in alle talen, installatiebestanden, pakketten, Mollie, SSL; e-mail bij een probleem en elke maandag"
+  "version": "3.8.2",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/a8f983dec555dcd8eff7d46cbe0362a05fcb7b11/ft4a-leden.zip",
+  "notes": "Dagelijkse controle: online software (doorsturen naar inloggen is correct) en sitemap-index juist gecontroleerd"
 }
