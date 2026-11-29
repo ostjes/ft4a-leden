@@ -1,5 +1,5 @@
 {
-  "version": "3.9.0",
+  "version": "3.9.1",
   "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/main/ft4a-leden.zip",
-  "notes": "Openbare pagina per voorbeeldoefening (14 oefeningen x 18 talen) met SEO-titel, beschrijving, hreflang, sitemap en link vanaf de pagina Oefeningen"
+  "notes": "Unieke SEO-titels en beschrijvingen voor en-us en pt-br (geen dubbele titels meer met en en pt)"
 }
