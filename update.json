@@ -1,5 +1,5 @@
 {
-  "version": "3.8.2",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/a8f983dec555dcd8eff7d46cbe0362a05fcb7b11/ft4a-leden.zip",
-  "notes": "Dagelijkse controle: online software (doorsturen naar inloggen is correct) en sitemap-index juist gecontroleerd"
+  "version": "3.9.0",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/main/ft4a-leden.zip",
+  "notes": "Openbare pagina per voorbeeldoefening (14 oefeningen x 18 talen) met SEO-titel, beschrijving, hreflang, sitemap en link vanaf de pagina Oefeningen"
 }
