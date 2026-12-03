@@ -1,5 +1,5 @@
 {
-  "version": "3.9.3",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/330f2dbe471feb4fc47950a8e0a1c29a37ca774d/ft4a-leden.zip",
-  "notes": "Social-links per taal: eigen Facebookpagina en YouTube-kanaal (oude kanaal Voetbal_Software_Oefeningen weg); anders de Engelse"
+  "version": "3.9.4",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f201695df45fc2e279231aad64dd64f9fbb57122/ft4a-leden.zip",
+  "notes": "Lid bewerken: einddatums schuiven bij opslaan niet meer 1 dag op (tijdzone)"
 }
