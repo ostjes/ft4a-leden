@@ -1,5 +1,5 @@
 {
-  "version": "3.9.4",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f201695df45fc2e279231aad64dd64f9fbb57122/ft4a-leden.zip",
-  "notes": "Lid bewerken: einddatums schuiven bij opslaan niet meer 1 dag op (tijdzone)"
+  "version": "3.9.5",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9cad423af9bdae1d0e6dd9b53f9514e9ed54b2e4/ft4a-leden.zip",
+  "notes": "Lid bewerken en leden importeren: einddatums schuiven niet meer 1 dag op (tijdzone)"
 }
