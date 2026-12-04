@@ -1,5 +1,5 @@
 {
-  "version": "3.9.6",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/6ca7453af88c50d362f14ab3331fb1647cafef1b/ft4a-leden.zip",
-  "notes": "Eenmalig: pakketnaam ingevuld voor leden van de oude site op basis van hun einddatums (datums ongewijzigd)"
+  "version": "3.9.7",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/89475eed038173d3fb54b235fed85266f6f03fe2/ft4a-leden.zip",
+  "notes": "Pinterest (Coach_FT4A) toegevoegd bij de social-links: footer, contactpagina en SEO"
 }
