@@ -1,5 +1,5 @@
 {
-  "version": "3.10.0",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f444fb9dbc88fb8df8a637309e8f8175e46bb406/ft4a-leden.zip",
-  "notes": "Menu: \"Prijzen\" heet nu \"Webshop\" (Shop, Boutique, Tienda … per taal), in header en footer"
+  "version": "3.10.1",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f413613983a7222c41b76f9a4180f5c2f573c36a/ft4a-leden.zip",
+  "notes": "Website breder: maximaal 1600 pixels (was 1300)"
 }
