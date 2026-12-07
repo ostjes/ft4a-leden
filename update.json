@@ -1,5 +1,5 @@
 {
-  "version": "3.11.26",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/53d7097d63f1ce9e5d2fa9ea63efd049b756c27f/ft4a-leden.zip",
-  "notes": "Voorbeeld prijzenpagina: inleiding per lijst op 1 lijn"
+  "version": "3.12.0",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/10f692c4f0b90953997bc32b29c2e50cdbc1e021/ft4a-leden.zip",
+  "notes": "Clubpakketten met activatiecodes; eigen codes voor de nieuwe prijzen; licentie-instellingen voor de nieuwe pakketten"
 }
