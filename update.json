@@ -1,5 +1,5 @@
 {
-  "version": "3.10.47",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/91104330c8cf6e8f5d6c8cc20750dc2196960867/ft4a-leden.zip",
-  "notes": "Pagina Software: software-icoon (scherm) naast de titel in plaats van een veld"
+  "version": "3.10.48",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/048cd109d3a0b0bf277194b614640dfc194137bc/ft4a-leden.zip",
+  "notes": "Achtergrond van alle pagina's met kleurverloop en zachte veldstrepen in plaats van één kleur"
 }
