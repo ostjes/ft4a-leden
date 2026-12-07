@@ -1,5 +1,5 @@
 {
-  "version": "3.11.25",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/b352093736ba774b7b13e9b2cb782d8251eafcd2/ft4a-leden.zip",
-  "notes": "Voorbeeld prijzenpagina: kolommen verticaal onderscheiden; 2 blokjes bij Goed om te weten weg"
+  "version": "3.11.26",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/53d7097d63f1ce9e5d2fa9ea63efd049b756c27f/ft4a-leden.zip",
+  "notes": "Voorbeeld prijzenpagina: inleiding per lijst op 1 lijn"
 }
