@@ -1,5 +1,5 @@
 {
-  "version": "3.10.13",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/bfffe6879a24b2c7840ec62d8c064da2e528b6c8/ft4a-leden.zip",
-  "notes": "Homepagina: de 4 functiekaarten 2 op 2; taalknoppen gecentreerd"
+  "version": "3.10.14",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/37bd7e819396a0df07f1f4c7dd2ce09ebd8964dd/ft4a-leden.zip",
+  "notes": "Homepagina: blok \"18 talen\" in de hoogte gecentreerd (evenveel ruimte boven en onder)"
 }
