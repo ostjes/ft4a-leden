@@ -1,5 +1,5 @@
 {
-  "version": "3.10.45",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/ed5bfc34490a0cb61b689074edb400c6b4b2f09f/ft4a-leden.zip",
-  "notes": "Automatisch bijwerken elk kwartier; aanpassingen van pagina's lopen vanzelf na een update"
+  "version": "3.10.46",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/ef01f3cd4b4acf2df5ee286b57b823c2474b72bc/ft4a-leden.zip",
+  "notes": "Geen punt meer op het einde van de titels (H1)"
 }
