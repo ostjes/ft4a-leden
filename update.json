@@ -1,5 +1,5 @@
 {
-  "version": "3.10.24",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/668c5d6fb1113ef604daf0c4179b3a6681403e61/ft4a-leden.zip",
-  "notes": "Pagina Oefeningen: band met tekst onder het veld van de voorbeeldoefeningen weg; klik op het veld opent het venster"
+  "version": "3.10.25",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/502bbb35c544928ce193b63e8916a51b41cb9ebd/ft4a-leden.zip",
+  "notes": "Footer: alle 18 talen met vlag; klik op een voorbeeldveld opent geen lege video meer"
 }
