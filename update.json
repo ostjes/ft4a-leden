@@ -1,5 +1,5 @@
 {
-  "version": "3.10.37",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f8ec35e1366aece544dbcdd6c4242b1e28d61d0c/ft4a-leden.zip",
-  "notes": "Pagina Software: banner en video's in één blok (tussenkop \"Bekijk de software in actie\" weg)"
+  "version": "3.10.38",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4b9a8bc53fe2b0b4e64a11572b576c7dd0c15930/ft4a-leden.zip",
+  "notes": "Pagina Software: video's in een venster met titelbalk ingekaderd"
 }
