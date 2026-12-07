@@ -1,5 +1,5 @@
 {
-  "version": "3.11.16",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/1caaee7b6c1dc30f5ddb4ef0e048de306fc6124e/ft4a-leden.zip",
-  "notes": "Voorbeeld prijzenpagina: kolom heet Clubpakketten"
+  "version": "3.11.17",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/d447e4bd6a25bcc3e408a0fb87907228ac7209a6/ft4a-leden.zip",
+  "notes": "Voorbeeld prijzenpagina: onderschrift bij Clubpakketten weg"
 }
