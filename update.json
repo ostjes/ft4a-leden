@@ -1,5 +1,5 @@
 {
-  "version": "3.11.9",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9e75d561f2156a0a93c111007fe52720b7e84e61/ft4a-leden.zip",
-  "notes": "Voorbeeld prijzenpagina: prijs per categorie telt op vanaf de software zonder oefeningen"
+  "version": "3.11.10",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/d33c3058505547726b645df62f2f00c906bc8000/ft4a-leden.zip",
+  "notes": "Voorbeeld prijzenpagina: prijs per categorie terug zoals in 3.11.8"
 }
