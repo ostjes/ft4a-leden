@@ -1,5 +1,5 @@
 {
-  "version": "3.10.63",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/6269dd732b98004dd79958f42ecf55ed23ca1545/ft4a-leden.zip",
-  "notes": "Video's: FT4A-banner in de taal van de pagina als thumbnail, met de titel van de video en de afspeelknop in de hoek"
+  "version": "3.10.64",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f53070252a992a2fdc4cd25ff47d54d2d835a7a4/ft4a-leden.zip",
+  "notes": "Video's handleiding: icoon in het label op de thumbnail, balk onder de video weg"
 }
