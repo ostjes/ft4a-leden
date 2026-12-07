@@ -1,5 +1,5 @@
 {
-  "version": "3.11.13",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/cf9084715cd28fa62631e07288693096fb0fc237/ft4a-leden.zip",
-  "notes": "Voorbeeld prijzenpagina: derde kolom clubpakket vanaf 3 trainers"
+  "version": "3.11.14",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/27b30dcf32b759968cb4f2bd8cbfd7a65cef1fdf/ft4a-leden.zip",
+  "notes": "Voorbeeld prijzenpagina: clubpakket enkel per jaar"
 }
