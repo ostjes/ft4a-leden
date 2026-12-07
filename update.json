@@ -1,5 +1,5 @@
 {
-  "version": "3.11.1",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/2c82713059978b9173dbd1c3684c20dc472f97ef/ft4a-leden.zip",
-  "notes": "Prijzen: keuze 1 jaar / levenslang niet meer zwevend"
+  "version": "3.11.2",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4b527dde3c3e786afe4295271c7b282f2c91b904/ft4a-leden.zip",
+  "notes": "Herstel: prijzen-aanpassingen enkel op de pagina Prijzen (Handleiding, Vragen en Reviews terug normaal)"
 }
