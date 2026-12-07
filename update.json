@@ -1,5 +1,5 @@
 {
-  "version": "3.10.48",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/048cd109d3a0b0bf277194b614640dfc194137bc/ft4a-leden.zip",
-  "notes": "Achtergrond van alle pagina's met kleurverloop en zachte veldstrepen in plaats van één kleur"
+  "version": "3.10.49",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/dd663e4d66d286425fe9b348742154e45eab675f/ft4a-leden.zip",
+  "notes": "Achtergrond: voetbalveld (lijnen, middencirkel, strafschopgebieden) met gemaaide stroken, zacht op de achtergrond"
 }
