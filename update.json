@@ -1,5 +1,5 @@
 {
-  "version": "3.11.19",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/fd60f4137cebdefba0b3ea26cdaecb6cc09b1e1b/ft4a-leden.zip",
-  "notes": "Voorbeeld prijzenpagina: 'ook Allerlei' weg bij de pakketten"
+  "version": "3.11.20",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/1356c129154c773ba5dfc9c154ffe3b4e792d9bc/ft4a-leden.zip",
+  "notes": "Voorbeeld prijzenpagina: duidelijker dat je eerst een categorie kiest; licentie voor 2 toestellen"
 }
