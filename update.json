@@ -1,5 +1,5 @@
 {
-  "version": "3.10.35",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/05493be3b15edf5336383867b34fd35197bc645f/ft4a-leden.zip",
-  "notes": "Pagina Software: geen afbeelding meer in de bovenste banner, tekst over de volle breedte"
+  "version": "3.10.36",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/dcc37026938c0935fa425c73e43599a2c0c5f304/ft4a-leden.zip",
+  "notes": "Pagina Software: banner over de volle breedte, extra alinea en 6 punten in kolommen (alle talen)"
 }
