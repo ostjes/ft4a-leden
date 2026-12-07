@@ -1,5 +1,5 @@
 {
-  "version": "3.14.1",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/d0e8f3385abd45f97d469160a16c7ac179f5a301/ft4a-leden.zip",
-  "notes": "Prijzenpagina: inleiding aangepast aan de nieuwe pakketten (alle oefeningen of 1 tot 3 categorieën, bij elke software)"
+  "version": "3.14.2",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/04f1260eb67359ca776ec1a401b0b26a05d332c8/ft4a-leden.zip",
+  "notes": "Bestellinks met de taal van de pagina (account, winkelmand en afrekenen in dezelfde taal); na registreren blijven de gekozen categorieën bewaard"
 }
