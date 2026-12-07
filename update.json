@@ -1,5 +1,5 @@
 {
-  "version": "3.13.0",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9cf787810aae8697678067f9514221b3363ec2e7/ft4a-leden.zip",
-  "notes": "Menu: Prijzen in alle talen; nieuwe webshoppagina (voorbeeld via /webshop/?pk=nieuw)"
+  "version": "3.14.0",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/369f32cdc5c1eed2db9130d44dec5637fee39803/ft4a-leden.zip",
+  "notes": "Nieuwe prijzenpagina en webshop live in alle 18 talen (vertaalde teksten, slugs, SEO, menu), productnamen vertaald met levenslang, clubcodes-mail in de taal van de bestelling"
 }
