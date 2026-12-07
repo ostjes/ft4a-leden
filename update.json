@@ -1,5 +1,5 @@
 {
-  "version": "3.11.5",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/eb23e46ebabef48315d579e387bb4dad4f02e577/ft4a-leden.zip",
-  "notes": "Afrekenen: vinkje 'akkoord met voorwaarden en privacybeleid, en met directe levering zonder bedenktijd'"
+  "version": "3.11.6",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4cf98f3200338a9e25b93d98f0bd203b2c380ac2/ft4a-leden.zip",
+  "notes": "Nieuwe prijzen per categorie klaargezet; voorbeeldpagina op /prijzen/?pk=nieuw"
 }
