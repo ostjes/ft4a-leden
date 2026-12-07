@@ -1,5 +1,5 @@
 {
-  "version": "3.14.0",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/369f32cdc5c1eed2db9130d44dec5637fee39803/ft4a-leden.zip",
-  "notes": "Nieuwe prijzenpagina en webshop live in alle 18 talen (vertaalde teksten, slugs, SEO, menu), productnamen vertaald met levenslang, clubcodes-mail in de taal van de bestelling"
+  "version": "3.14.1",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/d0e8f3385abd45f97d469160a16c7ac179f5a301/ft4a-leden.zip",
+  "notes": "Prijzenpagina: inleiding aangepast aan de nieuwe pakketten (alle oefeningen of 1 tot 3 categorieën, bij elke software)"
 }
