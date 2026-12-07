@@ -1,5 +1,5 @@
 {
-  "version": "3.11.2",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4b527dde3c3e786afe4295271c7b282f2c91b904/ft4a-leden.zip",
-  "notes": "Herstel: prijzen-aanpassingen enkel op de pagina Prijzen (Handleiding, Vragen en Reviews terug normaal)"
+  "version": "3.11.3",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/dc096f8e6e894f59e8f1d16030a0f98da2919e43/ft4a-leden.zip",
+  "notes": "Prijzenpagina teruggezet naar de vorige versie"
 }
