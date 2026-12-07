@@ -1,5 +1,5 @@
 {
-  "version": "3.10.34",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4b53be5f6a8905c528d5452f59959f46d135e43b/ft4a-leden.zip",
-  "notes": "Pagina Software: moderner blok \"Bekijk de software in actie\" (afbeeldingen van de software op de videokaarten, glazen afspeelknop, strakkere kaarten)"
+  "version": "3.10.35",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/05493be3b15edf5336383867b34fd35197bc645f/ft4a-leden.zip",
+  "notes": "Pagina Software: geen afbeelding meer in de bovenste banner, tekst over de volle breedte"
 }
