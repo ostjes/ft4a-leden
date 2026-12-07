@@ -1,5 +1,5 @@
 {
-  "version": "3.11.23",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/d918664241b938ce5945f2ac9e1e2f439639e806/ft4a-leden.zip",
-  "notes": "Voorbeeld prijzenpagina: titel en tekst 'Welk pakket kies je?' weg"
+  "version": "3.11.24",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9624cec14c2d97eb6d15f6129f525fcc62021dfa/ft4a-leden.zip",
+  "notes": "Voorbeeld prijzenpagina: knoppen 'Ga naar' in hoofdletters"
 }
