@@ -1,5 +1,5 @@
 {
-  "version": "3.12.0",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/10f692c4f0b90953997bc32b29c2e50cdbc1e021/ft4a-leden.zip",
-  "notes": "Clubpakketten met activatiecodes; eigen codes voor de nieuwe prijzen; licentie-instellingen voor de nieuwe pakketten"
+  "version": "3.13.0",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9cf787810aae8697678067f9514221b3363ec2e7/ft4a-leden.zip",
+  "notes": "Menu: Prijzen in alle talen; nieuwe webshoppagina (voorbeeld via /webshop/?pk=nieuw)"
 }
