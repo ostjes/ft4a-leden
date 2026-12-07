@@ -1,5 +1,5 @@
 {
-  "version": "3.10.62",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/487f8397311a6621ca901e9e2d3559b756d3b1f1/ft4a-leden.zip",
-  "notes": "Video's: echte startbeelden van Vimeo als thumbnail (handleiding en andere pagina's)"
+  "version": "3.10.63",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/6269dd732b98004dd79958f42ecf55ed23ca1545/ft4a-leden.zip",
+  "notes": "Video's: FT4A-banner in de taal van de pagina als thumbnail, met de titel van de video en de afspeelknop in de hoek"
 }
