@@ -1,5 +1,5 @@
 {
-  "version": "3.11.12",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/dc96e69cb1089330e2033ab2143365b05885e5a8/ft4a-leden.zip",
-  "notes": "Voorbeeld prijzenpagina: kaders van de pakketten niet meer doorschijnend"
+  "version": "3.11.13",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/cf9084715cd28fa62631e07288693096fb0fc237/ft4a-leden.zip",
+  "notes": "Voorbeeld prijzenpagina: derde kolom clubpakket vanaf 3 trainers"
 }
