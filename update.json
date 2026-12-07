@@ -1,5 +1,5 @@
 {
-  "version": "3.10.8",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/24e823d1fd36cb5b3d159e0e6f37371145a56436/ft4a-leden.zip",
-  "notes": "Aantal oefeningen per categorie op de homepagina en de pagina Oefeningen; homepagina-banner vernieuwd"
+  "version": "3.10.9",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/d2c73110c31cf33ca56a3b43d691fa24132c3176/ft4a-leden.zip",
+  "notes": "Aantal oefeningen per categorie ook op de homepagina en in alle talen"
 }
