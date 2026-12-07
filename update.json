@@ -1,5 +1,5 @@
 {
-  "version": "3.11.15",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/0edefcb38e80d71d229399439d191d353d961d48/ft4a-leden.zip",
-  "notes": "Voorbeeld prijzenpagina: titel '+ 1 categorie', past zich aan bij 2 en 3 categorieën"
+  "version": "3.11.16",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/1caaee7b6c1dc30f5ddb4ef0e048de306fc6124e/ft4a-leden.zip",
+  "notes": "Voorbeeld prijzenpagina: kolom heet Clubpakketten"
 }
