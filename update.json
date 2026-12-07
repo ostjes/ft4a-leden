@@ -1,5 +1,5 @@
 {
-  "version": "3.10.44",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/0edd55afd272c7c2cdc045712a918d7f38f6fa2f/ft4a-leden.zip",
-  "notes": "Pagina Software: icoon links van de titel; enkel de tweede lijn in het groen"
+  "version": "3.10.45",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/ed5bfc34490a0cb61b689074edb400c6b4b2f09f/ft4a-leden.zip",
+  "notes": "Automatisch bijwerken elk kwartier; aanpassingen van pagina's lopen vanzelf na een update"
 }
