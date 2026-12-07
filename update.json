@@ -1,5 +1,5 @@
 {
-  "version": "3.11.6",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4cf98f3200338a9e25b93d98f0bd203b2c380ac2/ft4a-leden.zip",
-  "notes": "Nieuwe prijzen per categorie klaargezet; voorbeeldpagina op /prijzen/?pk=nieuw"
+  "version": "3.11.7",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/b4ef812fa173bff33204aafb2034960db6cfc9f8/ft4a-leden.zip",
+  "notes": "Voorbeeld nieuwe prijzenpagina in de stijl van Ostjes (/prijzen/?pk=nieuw)"
 }
