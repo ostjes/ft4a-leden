@@ -1,5 +1,5 @@
 {
-  "version": "3.11.11",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/2b2afe4e52fab202be8149bc04c7f2db8441b22e/ft4a-leden.zip",
-  "notes": "Voorbeeld prijzenpagina: meer uitleg bij de pakketten"
+  "version": "3.11.12",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/dc96e69cb1089330e2033ab2143365b05885e5a8/ft4a-leden.zip",
+  "notes": "Voorbeeld prijzenpagina: kaders van de pakketten niet meer doorschijnend"
 }
