@@ -1,5 +1,5 @@
 {
-  "version": "3.11.7",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/b4ef812fa173bff33204aafb2034960db6cfc9f8/ft4a-leden.zip",
-  "notes": "Voorbeeld nieuwe prijzenpagina in de stijl van Ostjes (/prijzen/?pk=nieuw)"
+  "version": "3.11.8",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9ddeec9d1341b3eb9f039c2d36b80d4881414d69/ft4a-leden.zip",
+  "notes": "Voorbeeld prijzenpagina: kolommen 1 jaar en levenslang, beste keuze in het midden"
 }
