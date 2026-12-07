@@ -1,5 +1,5 @@
 {
-  "version": "3.10.59",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/49923bb118f71b5f3e7f4caa103200e1f7096eed/ft4a-leden.zip",
-  "notes": "Pagina Software: platformlabels weg"
+  "version": "3.10.60",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/6af428cd3437eab74028b6fb558604beef4021d7/ft4a-leden.zip",
+  "notes": "Pagina Handleiding: betere titel, ondertitel en introtekst (alle talen); titel niet meer volledig groen"
 }
