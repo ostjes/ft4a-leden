@@ -1,5 +1,5 @@
 {
-  "version": "3.10.38",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4b9a8bc53fe2b0b4e64a11572b576c7dd0c15930/ft4a-leden.zip",
-  "notes": "Pagina Software: video's in een venster met titelbalk ingekaderd"
+  "version": "3.10.39",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/edd88ada7ab079802af690042c0f28bedc6565bc/ft4a-leden.zip",
+  "notes": "Alle H1-titels even groot als op de homepagina; uitgebreidere titel op de pagina Software (alle talen)"
 }
