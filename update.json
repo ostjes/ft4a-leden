@@ -1,5 +1,5 @@
 {
-  "version": "3.10.23",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/61c3808e0b9c1c974c2d6688112ee37532b98426/ft4a-leden.zip",
-  "notes": "Pagina Oefeningen: geen knop Bewerken in het venster van de voorbeeldoefeningen"
+  "version": "3.10.24",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/668c5d6fb1113ef604daf0c4179b3a6681403e61/ft4a-leden.zip",
+  "notes": "Pagina Oefeningen: band met tekst onder het veld van de voorbeeldoefeningen weg; klik op het veld opent het venster"
 }
