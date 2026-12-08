@@ -1,5 +1,5 @@
 {
-  "version": "3.14.12",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/1bd195709a0ec81902b1ae5af8ef77461d3288a4/ft4a-leden.zip",
-  "notes": "Cache twee minuten na een update nog eens legen"
+  "version": "3.14.13",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/2ada6762cd72add144067c3b6e5715fc82d48703/ft4a-leden.zip",
+  "notes": "Prijzen: knoppen dichter bij de tabel"
 }
