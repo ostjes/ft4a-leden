@@ -1,5 +1,5 @@
 {
-  "version": "3.14.10",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/5474fa964dcc0646c91878ab317323bc583c9b1e/ft4a-leden.zip",
-  "notes": "Prijzen en Mijn account: eerst online, dan offline, dan offline + online"
+  "version": "3.14.11",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/81784df0330a3ec036df441212a457fbb6af779f/ft4a-leden.zip",
+  "notes": "Prijzen: knoppen per software, telkens één tabel"
 }
