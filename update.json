@@ -1,5 +1,5 @@
 {
-  "version": "3.14.4",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/647567b8d8affe88da8d0abbb69e2273820fa1f0/ft4a-leden.zip",
-  "notes": "Webshop: compactere pakkettegels"
+  "version": "3.14.5",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/8b21995bf8e55262b5e3ac93ec269816f366cabe/ft4a-leden.zip",
+  "notes": "Paginacache legen na elke update (nieuwe opmaak meteen zichtbaar)"
 }
