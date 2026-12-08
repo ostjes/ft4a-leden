@@ -1,5 +1,5 @@
 {
-  "version": "3.14.14",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/22012f02371f8dfc32feaf72e560593af04ce67a/ft4a-leden.zip",
-  "notes": "Prijzen: knoppen per software teruggedraaid, alle tabellen weer onder elkaar"
+  "version": "3.15.0",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/c58954bd44d6ceff139f4974275fba571a7655f2/ft4a-leden.zip",
+  "notes": "Cookiebanner met Consent Mode v2, cookiebeleid in 18 talen, link Cookies in de voettekst, privacybeleid bijgewerkt"
 }
