@@ -1,5 +1,5 @@
 {
-  "version": "3.14.9",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/2dccde5cf89204c443500efc3f53840dd4c22f9b/ft4a-leden.zip",
-  "notes": "Prijzen: lijst met categorieën uit de uitleg over de oefeningen"
+  "version": "3.14.10",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/5474fa964dcc0646c91878ab317323bc583c9b1e/ft4a-leden.zip",
+  "notes": "Prijzen en Mijn account: eerst online, dan offline, dan offline + online"
 }
