@@ -1,5 +1,5 @@
 {
-  "version": "3.14.5",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/8b21995bf8e55262b5e3ac93ec269816f366cabe/ft4a-leden.zip",
-  "notes": "Paginacache legen na elke update (nieuwe opmaak meteen zichtbaar)"
+  "version": "3.14.6",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/25cbbca7b032a91b895c863c9782bc24e58c74b0/ft4a-leden.zip",
+  "notes": "Webshop: stappenbalk gecentreerd en duidelijker"
 }
