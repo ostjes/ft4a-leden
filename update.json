@@ -1,5 +1,5 @@
 {
-  "version": "3.15.9",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/0f72545ec9744bb2ce76a71b02d64d21a175599f/ft4a-leden.zip",
-  "notes": "Webshop (Nederlands): grotere, scherpere teksten in de tegels"
+  "version": "3.15.10",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/a63732a5dfcd7827006ebca0f663cd1f2f1d90a7/ft4a-leden.zip",
+  "notes": "Webshop (Nederlands): grotere, scherpere teksten in de tegels; badge raakt de naam niet meer"
 }
