@@ -1,5 +1,5 @@
 {
-  "version": "3.15.14",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/fc6c115a5a323f590479ca96e1555ce8c7127999/ft4a-leden.zip",
-  "notes": "Prijzenpagina: het icoon staat naast de titel, de uitleg begint helemaal links."
+  "version": "3.15.15",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/522d257918310c67be6439e81bc29c8c14fb2a36/ft4a-leden.zip",
+  "notes": "Prijzen en webshop: de afbeelding in de banner wordt onderaan niet meer afgeknipt."
 }
