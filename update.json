@@ -1,5 +1,5 @@
 {
-  "version": "3.15.15",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/522d257918310c67be6439e81bc29c8c14fb2a36/ft4a-leden.zip",
-  "notes": "Prijzen en webshop: de afbeelding in de banner wordt onderaan niet meer afgeknipt."
+  "version": "3.15.16",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f127b6fad83865e9ec8e8fa410c7166ff53e4afb/ft4a-leden.zip",
+  "notes": "Webshop (nl): duidelijkere knoppen 'Bestel nu' (met winkelkarretje) en 'Kies categorieën' (met pijltje)."
 }
