@@ -1,5 +1,5 @@
 {
-  "version": "3.15.18",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/0522f44211ab52ab7719f3e48473c1b24412ef9e/ft4a-leden.zip",
-  "notes": "Afrekenen: twee even brede kolommen en de tekst bovenaan over de hele breedte. Software: de twee video's kleiner en in het midden."
+  "version": "3.15.19",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f7b7bc6a8016f565514bf1b0c8b93f23ae58310f/ft4a-leden.zip",
+  "notes": "ft4a.com opent in de taal van de browser; alleen een taal die je zelf kiest in het taalmenu gaat daarvoor."
 }
