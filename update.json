@@ -1,5 +1,5 @@
 {
-  "version": "3.15.21",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/c7b1cd93a0a4051571fbfa9b796a1e4f4b301f54/ft4a-leden.zip",
-  "notes": "Software: de twee kaders weer over de volle breedte, met de video kleiner en in het midden van het kader."
+  "version": "3.15.22",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/ccdc3d611c1b46f69e68c7972ffe9cde44a0202d/ft4a-leden.zip",
+  "notes": "Software: de kleinere video's krijgen de juiste hoogte (geen donkere band onderaan) en de tekst staat netjes onder de video."
 }
