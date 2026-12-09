@@ -1,5 +1,5 @@
 {
-  "version": "3.15.12",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/64f508fcaaaa665f5430f4f2c6c3187f086ff472/ft4a-leden.zip",
-  "notes": "Webshop (Nederlands): namen in de tegels terug op 13 px"
+  "version": "3.15.13",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/2d09537a4627b1461be75b2dd1ccdf8a66de8154/ft4a-leden.zip",
+  "notes": "Webshop (nl): rij 'Ga naar' en voettekst weg, stappenbalk verticaal in het midden, 'Beste keuze' in het midden en de tegels met beste keuze iets hoger."
 }
