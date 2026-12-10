@@ -1,5 +1,5 @@
 {
-  "version": "3.15.26",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/20b95f78c12faeb3043fe3608b9b7d92e50f94f3/ft4a-leden.zip",
-  "notes": "Pakketten: elke pakket krijgt zijn eigen productafbeelding (winkelmand, afrekenen, bestellingen)."
+  "version": "3.15.27",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/0e8064a67b2fc988e39fb1a66fcd495f4de8c453/ft4a-leden.zip",
+  "notes": "Pakketten: elk product krijgt een unieke, leesbare SKU (bv. FT4A-ONL-ALLE-1J)."
 }
