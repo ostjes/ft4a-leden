@@ -1,5 +1,5 @@
 {
-  "version": "3.15.32",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/365273f823d7822dbc4226b932e7796f90c2973a/ft4a-leden.zip",
-  "notes": "Software: titel in hoofdletters boven elke video (Tekenprogramma, Animatiemodule), in alle talen; de uitleg blijft alleen voor schermlezers en Google."
+  "version": "3.15.33",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/0567fe6354ada59b3586217dfeb9835bae186075/ft4a-leden.zip",
+  "notes": "Startpagina: de demovideo bovenaan verschijnt nu ook als ze al geladen was voor het script klaar was, en probeert opnieuw als het bestand even niet bereikbaar is (bv. tijdens een update). Bevat ook 3.15.32 (titels boven de video's op de softwarepagina)."
 }
