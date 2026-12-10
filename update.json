@@ -1,5 +1,5 @@
 {
-  "version": "3.15.24",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4116c8d91176b6820009410eacb3da0a7aa4b3a9/ft4a-leden.zip",
-  "notes": "Afrekenen: ook voor landen zonder eigen adresregels alleen naam, e-mailadres en land."
+  "version": "3.15.25",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/617de247bc9956019017d1303822694977d1c5ba/ft4a-leden.zip",
+  "notes": "Beheer opgekuist: de pagina's Leden importeren, Oefeningen importeren en Licenties overzetten zijn weg."
 }
