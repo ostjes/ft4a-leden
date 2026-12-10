@@ -1,5 +1,5 @@
 {
-  "version": "3.15.22",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/ccdc3d611c1b46f69e68c7972ffe9cde44a0202d/ft4a-leden.zip",
-  "notes": "Software: de kleinere video's krijgen de juiste hoogte (geen donkere band onderaan) en de tekst staat netjes onder de video."
+  "version": "3.15.23",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9bdb2fe58976e5830a3f9f3e48d5bcadf9ae16db/ft4a-leden.zip",
+  "notes": "Afrekenen: alleen naam, e-mailadres en land; geen adres, bedrijf, postcode, gemeente of provincie meer."
 }
