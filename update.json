@@ -1,5 +1,5 @@
 {
-  "version": "3.15.35",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/8b88ca070736c2831e1b814de918cc81bad967c2/ft4a-leden.zip",
-  "notes": "Mijn account: bij een nieuw account (trial of nog geen pakket) liep het blok 'Heb je een code van je club?' over de hele breedte. Het staat nu binnen de pagina, even breed als de andere kaders."
+  "version": "3.15.36",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/80e3bf75f868a6cb2a01285453ceecc89b9a07d7/ft4a-leden.zip",
+  "notes": "Nieuw: FT4A → Nu online. Toont welke ingelogde leden de laatste 5 minuten actief waren (pagina, pakket, toestel) en wie de laatste 24 uur. Teller in de zwarte balk bovenaan."
 }
