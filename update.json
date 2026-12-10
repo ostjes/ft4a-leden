@@ -1,5 +1,5 @@
 {
-  "version": "3.15.28",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/3a99f4bbfd7f3f33cc435b4c170b4a1a279de92e/ft4a-leden.zip",
-  "notes": "SEO: FT4A uit de paginatitels gehaald (webshop, cookiebeleid en en-us privacy, alle talen); titels blijven 55–60 tekens."
+  "version": "3.15.29",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/dbe49f3c82fd7deb66eb7cedac507588356ee945/ft4a-leden.zip",
+  "notes": "Software: nieuwe beelden bij de video's van het tekenprogramma en de animatiemodule, zonder tekst in het videokader (bovenop 3.15.28: titels zonder FT4A)."
 }
