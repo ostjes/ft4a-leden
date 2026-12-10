@@ -1,5 +1,5 @@
 {
-  "version": "3.15.31",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/6b6086250c2a42717c391b13a45e12d00f313c78/ft4a-leden.zip",
-  "notes": "Software: de tekst onder de twee video's is weg (blijft voor schermlezers en Google) en de video's zijn groter, met rondom dezelfde ruimte als bovenaan."
+  "version": "3.15.32",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/365273f823d7822dbc4226b932e7796f90c2973a/ft4a-leden.zip",
+  "notes": "Software: titel in hoofdletters boven elke video (Tekenprogramma, Animatiemodule), in alle talen; de uitleg blijft alleen voor schermlezers en Google."
 }
