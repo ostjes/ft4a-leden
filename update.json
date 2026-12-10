@@ -1,5 +1,5 @@
 {
-  "version": "3.15.23",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9bdb2fe58976e5830a3f9f3e48d5bcadf9ae16db/ft4a-leden.zip",
-  "notes": "Afrekenen: alleen naam, e-mailadres en land; geen adres, bedrijf, postcode, gemeente of provincie meer."
+  "version": "3.15.24",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4116c8d91176b6820009410eacb3da0a7aa4b3a9/ft4a-leden.zip",
+  "notes": "Afrekenen: ook voor landen zonder eigen adresregels alleen naam, e-mailadres en land."
 }
