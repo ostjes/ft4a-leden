@@ -1,5 +1,5 @@
 {
-  "version": "3.15.36",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/80e3bf75f868a6cb2a01285453ceecc89b9a07d7/ft4a-leden.zip",
-  "notes": "Nieuw: FT4A → Nu online. Toont welke ingelogde leden de laatste 5 minuten actief waren (pagina, pakket, toestel) en wie de laatste 24 uur. Teller in de zwarte balk bovenaan."
+  "version": "3.15.37",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/7c31e93b306157d9a0850ad4ceb686d43dda04de/ft4a-leden.zip",
+  "notes": "Leden: nieuwe kolom 'Laatst actief' (sorteerbaar), ook in de CSV-export en bij het profiel van een lid (met pagina en toestel)."
 }
