@@ -1,5 +1,5 @@
 {
-  "version": "3.15.30",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/21b8f344774e317e80eafd65b88afc704826022d/ft4a-leden.zip",
-  "notes": "Software: de kaders (video's, de drie blokken en de hulp) krijgen dezelfde achtergrond als op de startpagina."
+  "version": "3.15.31",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/6b6086250c2a42717c391b13a45e12d00f313c78/ft4a-leden.zip",
+  "notes": "Software: de tekst onder de twee video's is weg (blijft voor schermlezers en Google) en de video's zijn groter, met rondom dezelfde ruimte als bovenaan."
 }
