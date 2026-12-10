@@ -1,5 +1,5 @@
 {
-  "version": "3.15.33",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/0567fe6354ada59b3586217dfeb9835bae186075/ft4a-leden.zip",
-  "notes": "Startpagina: de demovideo bovenaan verschijnt nu ook als ze al geladen was voor het script klaar was, en probeert opnieuw als het bestand even niet bereikbaar is (bv. tijdens een update). Bevat ook 3.15.32 (titels boven de video's op de softwarepagina)."
+  "version": "3.15.34",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/a774869bb23a05a9ca2c256ea70e978c233e32fa/ft4a-leden.zip",
+  "notes": "Software: de titels boven de video's iets kleiner, gecentreerd en met een icoon (potlood voor Tekenprogramma, afspeelknop voor Animatiemodule), zoals bij de blokken eronder."
 }
