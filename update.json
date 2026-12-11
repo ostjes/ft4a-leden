@@ -1,5 +1,5 @@
 {
-  "version": "3.15.37",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/7c31e93b306157d9a0850ad4ceb686d43dda04de/ft4a-leden.zip",
-  "notes": "Leden: nieuwe kolom 'Laatst actief' (sorteerbaar), ook in de CSV-export en bij het profiel van een lid (met pagina en toestel)."
+  "version": "3.15.38",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/efee92a24d4f70f4ab583c4bebdd6cfe15dc7ec1/ft4a-leden.zip",
+  "notes": "Updatemelding van de software: link naar ft4a.com/download/ (downloads in de taal van de bezoeker), uitleg in alle 16 talen van de software, en zonder login eerst inloggen in de eigen taal waarna de download meteen start."
 }
