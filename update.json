@@ -1,5 +1,5 @@
 {
-  "version": "3.16.3",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f5be4cfe548719ca3ab1087187489c117f661dbe/ft4a-leden.zip",
-  "notes": "Startpagina: blok 18 talen verticaal in het midden tussen de categoriekaarten en de voettekst (104 px boven en onder, op elke schermbreedte)."
+  "version": "3.16.4",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/18751e0e0898d98a6cf10dc5840e68aec1d44756/ft4a-leden.zip",
+  "notes": "Oefeningenpagina: de zes blokken bovenaan (Tekening, Animatie, Uitleg …) in dezelfde opmaak als de functieblokken van de startpagina: icoon en titel op één lijn, lijn en gloed in de kleur van het icoon, lichtvlek bij de muis."
 }
