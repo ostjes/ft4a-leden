@@ -1,5 +1,5 @@
 {
-  "version": "3.16.11",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/d7e50a8199653688d8466c1faf87f14e9f7f77c5/ft4a-leden.zip",
-  "notes": "Webshop en prijzenpagina: de knoppen Bestel nu en Kies categorieën, en het kader om categorieën te kiezen, in de lichte kleur van de soort software in plaats van groen."
+  "version": "3.16.12",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/eb8a809d19ae1e4fb2eb5046eef7eef844ae146e/ft4a-leden.zip",
+  "notes": "Webshop en prijzenpagina: Bestel nu ziet er nu uit zoals Kies categorieën (rand in de kleur van de soort software, vleugje kleur, witte tekst)."
 }
