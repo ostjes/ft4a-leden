@@ -1,5 +1,5 @@
 {
-  "version": "3.16.10",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/694453abc4d3ef9f4a870afa991bf6f12ad0a66a/ft4a-leden.zip",
-  "notes": "Webshop: het label Beste keuze staat vóór de gekleurde lijn bovenaan de tegel, zodat de lijn niet meer door het label loopt."
+  "version": "3.16.11",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/d7e50a8199653688d8466c1faf87f14e9f7f77c5/ft4a-leden.zip",
+  "notes": "Webshop en prijzenpagina: de knoppen Bestel nu en Kies categorieën, en het kader om categorieën te kiezen, in de lichte kleur van de soort software in plaats van groen."
 }
