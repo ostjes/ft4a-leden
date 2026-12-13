@@ -1,5 +1,5 @@
 {
-  "version": "3.15.38",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/efee92a24d4f70f4ab583c4bebdd6cfe15dc7ec1/ft4a-leden.zip",
-  "notes": "Updatemelding van de software: link naar ft4a.com/download/ (downloads in de taal van de bezoeker), uitleg in alle 16 talen van de software, en zonder login eerst inloggen in de eigen taal waarna de download meteen start."
+  "version": "3.16.0",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/115b7d14e8603b4be826056ff9229256fa8b3f63/ft4a-leden.zip",
+  "notes": "Modernere stijl in dezelfde huisstijl (gloed en korrel in de achtergrond, glazen chips en knoppen, kaarten met diepte, zwevende menubalk, één rij in de menubalk op gsm, inschuiven bij het scrollen). Eerst alleen zichtbaar voor beheerders; live zetten via Stijl in de zwarte balk bovenaan."
 }
