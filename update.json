@@ -1,5 +1,5 @@
 {
-  "version": "3.16.7",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/cbbef07cfab1acc8b0c7f9545b6785bb2c259305/ft4a-leden.zip",
-  "notes": "Prijzenpagina: elke soort software een eigen kleur (online blauw, offline oranje, offline + online paars; De oefeningen groen) in de infoblokken, de prijstabellen, de titels en de knoppen bij Ga naar."
+  "version": "3.16.8",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/0f580094606d985af1dba1c2424ae39d49fc320d/ft4a-leden.zip",
+  "notes": "Webshop: tegels in de opmaak van de startpagina (glans, ronde hoeken, gloed bij hover) en met de kleur per soort software zoals op de prijzenpagina (online blauw, offline oranje, offline + online paars); de beste keuze blijft groen."
 }
