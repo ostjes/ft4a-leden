@@ -1,5 +1,5 @@
 {
-  "version": "3.16.9",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/3435261fa1e613b954a4d62eb2ccb57ef37defc4/ft4a-leden.zip",
-  "notes": "Beste keuze niet meer groen maar in de kleur van de soort software (online blauw, offline oranje, offline + online paars): rand, label, icoon en tint, in de webshop en op de prijzenpagina. Hover-gloed van de webshoptegels in dezelfde kleur."
+  "version": "3.16.10",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/694453abc4d3ef9f4a870afa991bf6f12ad0a66a/ft4a-leden.zip",
+  "notes": "Webshop: het label Beste keuze staat vóór de gekleurde lijn bovenaan de tegel, zodat de lijn niet meer door het label loopt."
 }
