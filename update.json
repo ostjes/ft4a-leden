@@ -1,5 +1,5 @@
 {
-  "version": "3.16.0",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/115b7d14e8603b4be826056ff9229256fa8b3f63/ft4a-leden.zip",
-  "notes": "Modernere stijl in dezelfde huisstijl (gloed en korrel in de achtergrond, glazen chips en knoppen, kaarten met diepte, zwevende menubalk, één rij in de menubalk op gsm, inschuiven bij het scrollen). Eerst alleen zichtbaar voor beheerders; live zetten via Stijl in de zwarte balk bovenaan."
+  "version": "3.16.1",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/2149b7aedcd3d65005b4c878ed28e7ca20645528/ft4a-leden.zip",
+  "notes": "Afbeeldingen van de video's (handleiding): achtergrond in het groengrijs van de site in plaats van donkergroen, in alle 17 bannertalen; logo, teksten en groene lijn ongewijzigd."
 }
