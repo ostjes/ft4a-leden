@@ -1,5 +1,5 @@
 {
-  "version": "3.16.1",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/2149b7aedcd3d65005b4c878ed28e7ca20645528/ft4a-leden.zip",
-  "notes": "Afbeeldingen van de video's (handleiding): achtergrond in het groengrijs van de site in plaats van donkergroen, in alle 17 bannertalen; logo, teksten en groene lijn ongewijzigd."
+  "version": "3.16.2",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f7f5634f307541a886c052b5950646aa952d96cb/ft4a-leden.zip",
+  "notes": "Blok 18 talen: de taalknoppen staan netjes onder elkaar in kolommen van gelijke breedte (3 kolommen, 2 op een smalle laptop en op gsm)."
 }
