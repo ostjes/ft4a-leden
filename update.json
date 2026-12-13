@@ -1,5 +1,5 @@
 {
-  "version": "3.16.5",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/3b83b15d821420d41c9543f8456b56468c3b7012/ft4a-leden.zip",
-  "notes": "Softwarepagina: alle kaders in de opmaak van de startpagina (glans, hoeken van 20 px, diepte, gloed bij hover); de blokken Tekenprogramma, Animatiemodule en Opslaan en delen, de twee videokaarten, het hulpblok en de aanbevolen download krijgen een lijn en hoekgloed in hun kleur."
+  "version": "3.16.6",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/99587d698394760094947ea0ac16a8745df4da7d/ft4a-leden.zip",
+  "notes": "Prijzenpagina in de opmaak van de startpagina: de drie infoblokken (icoon en titel op één lijn), de blokken Goed om te weten en de prijstabellen met glans, hoeken van 20 px, groene lijn bovenaan en gloed."
 }
