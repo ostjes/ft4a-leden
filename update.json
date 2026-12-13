@@ -1,5 +1,5 @@
 {
-  "version": "3.16.4",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/18751e0e0898d98a6cf10dc5840e68aec1d44756/ft4a-leden.zip",
-  "notes": "Oefeningenpagina: de zes blokken bovenaan (Tekening, Animatie, Uitleg …) in dezelfde opmaak als de functieblokken van de startpagina: icoon en titel op één lijn, lijn en gloed in de kleur van het icoon, lichtvlek bij de muis."
+  "version": "3.16.5",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/3b83b15d821420d41c9543f8456b56468c3b7012/ft4a-leden.zip",
+  "notes": "Softwarepagina: alle kaders in de opmaak van de startpagina (glans, hoeken van 20 px, diepte, gloed bij hover); de blokken Tekenprogramma, Animatiemodule en Opslaan en delen, de twee videokaarten, het hulpblok en de aanbevolen download krijgen een lijn en hoekgloed in hun kleur."
 }
