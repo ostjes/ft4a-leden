@@ -1,5 +1,5 @@
 {
-  "version": "3.16.13",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/c6e0838939c2237964ff2c0091918afcd7153c6e/ft4a-leden.zip",
-  "notes": "Prijzenpagina: in de rijen met categorieën is de prijs niet meer vaag zolang er niets gekozen is, en 'Kies eerst een categorie' is een gestippelde knop in de kleur van de tabel met een pijl naar het keuzekader."
+  "version": "3.16.14",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/73f86b1b184c6aeb807bd0b26e09467c1f2fba6c/ft4a-leden.zip",
+  "notes": "Prijzenpagina: de regel 'per jaar, 3 trainers' onder de clubprijs is weg; de teller toont het aantal trainers."
 }
