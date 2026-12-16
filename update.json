@@ -1,5 +1,5 @@
 {
-  "version": "3.16.14",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/73f86b1b184c6aeb807bd0b26e09467c1f2fba6c/ft4a-leden.zip",
-  "notes": "Prijzenpagina: de regel 'per jaar, 3 trainers' onder de clubprijs is weg; de teller toont het aantal trainers."
+  "version": "3.16.15",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/871385438f1615c0f8ff12deee91af1e95582364/ft4a-leden.zip",
+  "notes": "Pagina Oefeningen: de zes blokken (Tekening, Animatie, Uitleg, …) staan nu onder de voorbeeldoefeningen, in alle talen."
 }
