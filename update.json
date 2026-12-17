@@ -1,5 +1,5 @@
 {
-  "version": "3.16.18",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/808682ed74db75df4610314afeb1aa2ee5e36b53/ft4a-leden.zip",
-  "notes": "Welkomstmail: de knop 'Bekijk de pakketten' gaat naar de webshop in de taal van het lid (was de keuzelijst op Mijn account)."
+  "version": "3.16.19",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/a6ca86d588e29c081d42b40229e3133390e4ad6d/ft4a-leden.zip",
+  "notes": "Nieuw: FT4A → Opruimen. Accounts die minstens 30 dagen verlopen zijn, worden elke dag verwijderd; het e-mailadres blijft bewaard in de lijst van de promotiemail. Staat uit tot het aangezet wordt."
 }
