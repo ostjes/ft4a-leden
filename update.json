@@ -1,5 +1,5 @@
 {
-  "version": "3.16.17",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/e178a4ee2d4494310dd61053c990445dbeb9f8e4/ft4a-leden.zip",
-  "notes": "Mijn account: in het Arabisch wijst de pijl bij 'Bekijk de pakketten' en 'Verder' naar links (leesrichting)."
+  "version": "3.16.18",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/808682ed74db75df4610314afeb1aa2ee5e36b53/ft4a-leden.zip",
+  "notes": "Welkomstmail: de knop 'Bekijk de pakketten' gaat naar de webshop in de taal van het lid (was de keuzelijst op Mijn account)."
 }
