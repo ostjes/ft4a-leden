@@ -1,5 +1,5 @@
 {
-  "version": "3.16.20",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/8f8e3cff543f52f84cb18db143d3b3efd2c47f3d/ft4a-leden.zip",
-  "notes": "Opruimen: ook accounts die zich minstens 30 dagen geleden registreerden zonder ooit een proefperiode of pakket, worden verwijderd; het e-mailadres blijft bewaard (niet in de wachtrij van de promotiemail)."
+  "version": "3.16.21",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/614d629b3ca3a20fca86f7dfa70660c225a991bb/ft4a-leden.zip",
+  "notes": "FT4A → Opruimen: uitleg bovenaan verduidelijkt."
 }
