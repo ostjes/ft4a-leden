@@ -1,5 +1,5 @@
 {
-  "version": "3.16.16",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/07f26bd2cec6323064612ea48fcad8d229496270/ft4a-leden.zip",
-  "notes": "Mijn account: een nieuw lid krijgt na het registreren eerst de vraag of het de software 7 dagen gratis wil proberen of meteen naar de pakketten (webshop) wil gaan."
+  "version": "3.16.17",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/e178a4ee2d4494310dd61053c990445dbeb9f8e4/ft4a-leden.zip",
+  "notes": "Mijn account: in het Arabisch wijst de pijl bij 'Bekijk de pakketten' en 'Verder' naar links (leesrichting)."
 }
