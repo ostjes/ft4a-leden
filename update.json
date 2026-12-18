@@ -1,5 +1,5 @@
 {
-  "version": "3.16.23",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/e966f9dd555a005728161c33c32d1696d86e196e/ft4a-leden.zip",
-  "notes": "Omschrijving voor Google van de prijzenpagina korter gemaakt in DA, NO, PL, PT-BR, RO, SV en TR, zodat ze met de bedragen in de eigen munt tussen 150 en 160 tekens blijft."
+  "version": "3.16.24",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/961c90041909ce794ad56fd5221bb44ee93b27a6/ft4a-leden.zip",
+  "notes": "De voettekst staat altijd onderaan het scherm, ook op korte pagina's zoals een lege winkelmand."
 }
