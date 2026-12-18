@@ -1,5 +1,5 @@
 {
-  "version": "3.16.21",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/614d629b3ca3a20fca86f7dfa70660c225a991bb/ft4a-leden.zip",
-  "notes": "FT4A → Opruimen: uitleg bovenaan verduidelijkt."
+  "version": "3.16.22",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f2457fda41f37c3ddfcfab954284765cccff48c8/ft4a-leden.zip",
+  "notes": "Prijzen in de munt van de taal (UK £, US $, BR R$, PL zł, RO lei, DA/SV/NO kr, TR ₺, AR US$) op de prijzenpagina, in de webshop, in Mijn account en in de omschrijving voor Google. Afrekenen blijft in euro."
 }
