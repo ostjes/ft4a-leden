@@ -1,5 +1,5 @@
 {
-  "version": "3.16.22",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/f2457fda41f37c3ddfcfab954284765cccff48c8/ft4a-leden.zip",
-  "notes": "Prijzen in de munt van de taal (UK £, US $, BR R$, PL zł, RO lei, DA/SV/NO kr, TR ₺, AR US$) op de prijzenpagina, in de webshop, in Mijn account en in de omschrijving voor Google. Afrekenen blijft in euro."
+  "version": "3.16.23",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/e966f9dd555a005728161c33c32d1696d86e196e/ft4a-leden.zip",
+  "notes": "Omschrijving voor Google van de prijzenpagina korter gemaakt in DA, NO, PL, PT-BR, RO, SV en TR, zodat ze met de bedragen in de eigen munt tussen 150 en 160 tekens blijft."
 }
