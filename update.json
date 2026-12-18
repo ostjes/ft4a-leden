@@ -1,5 +1,5 @@
 {
-  "version": "3.16.25",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/01b582c9c40aa7aba9c43e0e2d1ee6422d65fbd4/ft4a-leden.zip",
-  "notes": "Duitse en Arabische site linken naar hun eigen YouTube-kanaal (@FT4A_Software_Uebungen, @FT4A_Barnamaj_Tamarin) in de voettekst, op Contact en in de schema-gegevens."
+  "version": "3.16.26",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/28a9e66375cacf1b1509a97523d1a92be96e5212/ft4a-leden.zip",
+  "notes": "Omschrijvingen voor Google (home en Oefeningen, 18 talen): 2300+ oefeningen in plaats van 600+. Taalmenu: Suomi en Norsk. Nieuwe beheerpagina FT4A → Oude site (doorverwijzing footballtraining4all.com nakijken)."
 }
