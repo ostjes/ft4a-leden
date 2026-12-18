@@ -1,5 +1,5 @@
 {
-  "version": "3.16.26",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/28a9e66375cacf1b1509a97523d1a92be96e5212/ft4a-leden.zip",
-  "notes": "Omschrijvingen voor Google (home en Oefeningen, 18 talen): 2300+ oefeningen in plaats van 600+. Taalmenu: Suomi en Norsk. Nieuwe beheerpagina FT4A → Oude site (doorverwijzing footballtraining4all.com nakijken)."
+  "version": "3.16.27",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/c69bfa2f25cd4f95b47e819811528fc2fa9a07e9/ft4a-leden.zip",
+  "notes": "Oude adressen van footballtraining4all.com (bv. /nl-nl/oefeningen/u61.aspx, /fr-fr/) gaan weer met een 301 naar de juiste pagina in de juiste taal, nu via de plugin in plaats van .htaccess."
 }
