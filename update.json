@@ -1,5 +1,5 @@
 {
-  "version": "3.16.24",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/961c90041909ce794ad56fd5221bb44ee93b27a6/ft4a-leden.zip",
-  "notes": "De voettekst staat altijd onderaan het scherm, ook op korte pagina's zoals een lege winkelmand."
+  "version": "3.16.25",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/01b582c9c40aa7aba9c43e0e2d1ee6422d65fbd4/ft4a-leden.zip",
+  "notes": "Duitse en Arabische site linken naar hun eigen YouTube-kanaal (@FT4A_Software_Uebungen, @FT4A_Barnamaj_Tamarin) in de voettekst, op Contact en in de schema-gegevens."
 }
