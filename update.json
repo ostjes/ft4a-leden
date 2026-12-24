@@ -1,5 +1,5 @@
 {
-  "version": "3.16.27",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/c69bfa2f25cd4f95b47e819811528fc2fa9a07e9/ft4a-leden.zip",
-  "notes": "Oude adressen van footballtraining4all.com (bv. /nl-nl/oefeningen/u61.aspx, /fr-fr/) gaan weer met een 301 naar de juiste pagina in de juiste taal, nu via de plugin in plaats van .htaccess."
+  "version": "3.16.28",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/64844d26feffe3836c1aae3a4cbd22a5f0ad704b/ft4a-leden.zip",
+  "notes": "robots.txt staat nu als vast bestand op de server (zelfde regels), zodat Google en Bing het altijd kunnen ophalen, ook als de database even niet antwoordt."
 }
