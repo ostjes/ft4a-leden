@@ -1,5 +1,5 @@
 {
-  "version": "3.16.31",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/cff5827edd95481b75719c7694310e755460fdbf/ft4a-leden.zip",
-  "notes": "Prijzenpagina: prijs iets kleiner (1.5rem, op gsm 1.3rem), rustiger beeld."
+  "version": "3.16.32",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/cc96345f74a48fdd729a9f53797ef1d82bc03479/ft4a-leden.zip",
+  "notes": "Prijzenpagina: prijs, regel en knop iets verder uit elkaar."
 }
