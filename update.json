@@ -1,5 +1,5 @@
 {
-  "version": "3.16.34",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9342498f9e700a9a9ab13a52294e17a60003b377/ft4a-leden.zip",
-  "notes": "Testversie prijzenpagina (?pk=test): clubpakketten in hetzelfde overzicht, met één teller voor het aantal trainers."
+  "version": "3.16.35",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/ddcc9bb718cd9c42c36248096f3fef3fdb55696a/ft4a-leden.zip",
+  "notes": "Clubkorting 15 % in plaats van 10 % (prijzen, webshop, afrekenen, testpagina en vraag 7 op de pagina Vragen in alle talen)."
 }
