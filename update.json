@@ -1,5 +1,5 @@
 {
-  "version": "3.16.32",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/cc96345f74a48fdd729a9f53797ef1d82bc03479/ft4a-leden.zip",
-  "notes": "Prijzenpagina: prijs, regel en knop iets verder uit elkaar."
+  "version": "3.16.33",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/86c9e1c7b22eda035518837934b1dd4f876e216d/ft4a-leden.zip",
+  "notes": "Testversie van de prijzenpagina (?pk=test): één overzicht van 3 x 3 pakketten, categorieën in een venster, clubkader."
 }
