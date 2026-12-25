@@ -1,5 +1,5 @@
 {
-  "version": "3.16.29",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/74396691108965a76255948e95f97100d7bbd8f5/ft4a-leden.zip",
-  "notes": "robots.txt korter: de privépagina's (account, inloggen, oefening toevoegen in 18 talen) staan er niet meer in; ze hebben al noindex."
+  "version": "3.16.30",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/0d3c693a70cb8cedcfc1b8a3d9d0a04404625531/ft4a-leden.zip",
+  "notes": "Prijzenpagina: de teller voor het aantal trainers is even hoog als de regel \"eenmalig\", zodat prijs en knop in de drie kolommen op één lijn staan."
 }
