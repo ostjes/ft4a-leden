@@ -1,5 +1,5 @@
 {
-  "version": "3.16.33",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/86c9e1c7b22eda035518837934b1dd4f876e216d/ft4a-leden.zip",
-  "notes": "Testversie van de prijzenpagina (?pk=test): één overzicht van 3 x 3 pakketten, categorieën in een venster, clubkader."
+  "version": "3.16.34",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9342498f9e700a9a9ab13a52294e17a60003b377/ft4a-leden.zip",
+  "notes": "Testversie prijzenpagina (?pk=test): clubpakketten in hetzelfde overzicht, met één teller voor het aantal trainers."
 }
