@@ -1,5 +1,5 @@
 {
-  "version": "3.16.50",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9e3cdbdc9ff5ea7d1923563a36c2e2c11d4c33cf/ft4a-leden.zip",
-  "notes": "Prijzenpagina: twee groene regels onder elke kolomtitel (Software: tekenprogramma en animatiemodule; categorieën: kies tot 3 van de 6, ook de nieuwe oefeningen; alle oefeningen). Bevat ook 3.16.49 (titels zoals de webshop)."
+  "version": "3.16.51",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/d2dcc17ecaae8dae5e44d777de307815c750dbb5/ft4a-leden.zip",
+  "notes": "Prijzenpagina: de kenmerken met vinkjes starten links onder het icoon en de eerste kolom is iets breder, zodat ze op 1440 px op één lijn passen."
 }
