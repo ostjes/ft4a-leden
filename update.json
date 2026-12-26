@@ -1,5 +1,5 @@
 {
-  "version": "3.16.38",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/2ba36dae52449c8630d588e03b29ea30ff656ff3/ft4a-leden.zip",
-  "notes": "Prijzenpagina en webshop: geen Beste keuze meer; kolommen software, 1 tot 3 categorieën, alle oefeningen."
+  "version": "3.16.39",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/1691c5c1d6799960fcee56f02355e1a9e8b5a3d1/ft4a-leden.zip",
+  "notes": "Webshop: korte kolomtitels (software, software + categorieën, software + oefeningen) met info-icoontje naar de prijzenpagina."
 }
