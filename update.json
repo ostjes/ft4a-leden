@@ -1,5 +1,5 @@
 {
-  "version": "3.16.41",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/86aa9867a2df4eb8ba208ec820340cd6d8750d07/ft4a-leden.zip",
-  "notes": "WP Fastest Cache slaat nu de startpagina (doorsturing naar de taal van de bezoeker) en de pagina's met een formulier (Account, Contact) over; die plugin kijkt niet naar DONOTCACHEPAGE."
+  "version": "3.16.42",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/736d418c3958e9d3889e5e1b28b21fe59149e25b/ft4a-leden.zip",
+  "notes": "Prijzen/webshop: onder de kolom Software een groene regel \"Tekenprogramma en animatiemodule\" (alle talen). Bevat ook 3.16.41 (WP Fastest Cache slaat de startpagina en de formulierpagina's over)."
 }
