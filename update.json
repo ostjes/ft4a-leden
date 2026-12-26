@@ -1,5 +1,5 @@
 {
-  "version": "3.16.45",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/194990e50c0a58d94c0aef9a2ae0cb3d2d17946d/ft4a-leden.zip",
-  "notes": "Venster met categorieën: de regel \"+ € 5 per extra categorie (levenslang + € 21)\" onderaan weg. Bevat ook 3.16.41–3.16.44."
+  "version": "3.16.46",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/c5d70c703a2732e735da66575334c10ea9ebc4e9/ft4a-leden.zip",
+  "notes": "Webshop: kolomtitel \"Software + alle oefeningen\" (alle talen). Bevat ook 3.16.45 (regel \"+ € 5 per extra categorie\" uit het venster)."
 }
