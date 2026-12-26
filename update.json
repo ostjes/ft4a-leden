@@ -1,5 +1,5 @@
 {
-  "version": "3.16.39",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/1691c5c1d6799960fcee56f02355e1a9e8b5a3d1/ft4a-leden.zip",
-  "notes": "Webshop: korte kolomtitels (software, software + categorieën, software + oefeningen) met info-icoontje naar de prijzenpagina."
+  "version": "3.16.40",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/6a568bb26aac7c4ae50c2999896b5f95ebd57d82/ft4a-leden.zip",
+  "notes": "Prijzen/webshop: kolomtitels in hoofdletters; kolom categorieën breed genoeg zodat \"Ook de nieuwe oefeningen van je gekozen categorieën\" op één lijn staat. WP Fastest Cache wordt nu mee geleegd na elke update; startpagina niet meer in die cache."
 }
