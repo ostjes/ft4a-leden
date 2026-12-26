@@ -1,5 +1,5 @@
 {
-  "version": "3.16.44",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/06975f8a34cac1f3f9f62e8ab8d3841428af9132/ft4a-leden.zip",
-  "notes": "Venster met categorieën: genummerde stappen (1 kies categorieën, 2 bestel) en na de keuze gekleurde bestelknoppen die even oplichten. Bevat ook 3.16.41–3.16.43."
+  "version": "3.16.45",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/194990e50c0a58d94c0aef9a2ae0cb3d2d17946d/ft4a-leden.zip",
+  "notes": "Venster met categorieën: de regel \"+ € 5 per extra categorie (levenslang + € 21)\" onderaan weg. Bevat ook 3.16.41–3.16.44."
 }
