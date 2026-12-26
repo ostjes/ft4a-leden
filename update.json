@@ -1,5 +1,5 @@
 {
-  "version": "3.16.62",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/afae0ab9bbe34db36f0b15049144197227d9f713/ft4a-leden.zip",
-  "notes": "Gsm: titels met een icoon (o.a. Tegneprogrammet, Animationsmodulen in de handleiding) worden nu ook kleiner als een woord niet past, in plaats van af te breken; nauwkeuriger meten. Kleinste gsm's (tot 360 px): knoppen iets minder opvulling. Bevat 3.16.61."
+  "version": "3.16.63",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/6cabd3f433eb34e855ea922f78fffef6ad99c452/ft4a-leden.zip",
+  "notes": "Beveiliging: naam van het beheerdersaccount niet meer zichtbaar (/?author=, /author/, gebruikerslijst in de REST-API); categorie-, tag- en datumpagina's van WordPress naar de startpagina. Snelheid: cache wordt na het legen vanzelf opnieuw opgebouwd; WooCommerce-bestanden alleen op webshop, winkelmand, afrekenen en account; de Nederlandse startpagina komt uit de cache (doorsturen naar de taal van de bezoeker gebeurt in de browser). Niet-bestaande pagina's tonen de 404-pagina met status 404. Bij afrekenen staat de Nederlandse pakketbeschrijving niet meer onder de naam."
 }
