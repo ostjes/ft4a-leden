@@ -1,5 +1,5 @@
 {
-  "version": "3.16.64",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/b014f6332558bb5726ac558c50c70444c3c59874/ft4a-leden.zip",
-  "notes": "/mijn-account/, /winkelmand/ en /afrekenen/ (oude links en e-mails) gaan met een 301 naar /my-account/, /cart/ en /checkout/ in plaats van naar de 404-pagina. Meer gegevens in de status van het opnieuw opbouwen van de cache. Bevat 3.16.63 (beveiliging, snelheid, 404-pagina, afrekenen)."
+  "version": "3.16.65",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/67e93f1c746572be3c34a7b53c24996be2cb2cfc/ft4a-leden.zip",
+  "notes": "Cache opnieuw opbouwen rustiger: 4 pagina's per keer met 1,5 s pauze (de eerste ronde deed 486 pagina's in 14 minuten, maar de site was in die tijd trager). Bevat 3.16.63 en 3.16.64."
 }
