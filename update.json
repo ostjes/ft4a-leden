@@ -1,5 +1,5 @@
 {
-  "version": "3.16.60",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4726aba2ececce6e1d77104fcde3f09c8d3a1d34/ft4a-leden.zip",
-  "notes": "Gsm: lange woorden in de grote titel (o.a. Software, AGB, Datenschutz, Privacy RU, Personvern, Finse pagina's) breken nu af in plaats van de pagina opzij te laten schuiven. Arabische Contact- en Accountpagina: verborgen veld gaf 10.000 px horizontaal scrollen, opgelost. Bevat 3.16.59 (Pinterest)."
+  "version": "3.16.61",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/496062dd4c9d15306285d8b06c26bf386aceab06/ft4a-leden.zip",
+  "notes": "Gsm: is een woord in een titel te lang voor het scherm (Geschäftsbedingungen, Jalkapalloharjoitteita …), dan wordt die titel kleiner tot het woord heel past, in plaats van het woord af te breken. Lange woorden in gewone tekst (o.a. Gegevensbeschermingsautoriteit op /privacy/) laten de pagina niet meer opzij schuiven. Bevat 3.16.60."
 }
