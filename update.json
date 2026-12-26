@@ -1,5 +1,5 @@
 {
-  "version": "3.16.63",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/6cabd3f433eb34e855ea922f78fffef6ad99c452/ft4a-leden.zip",
-  "notes": "Beveiliging: naam van het beheerdersaccount niet meer zichtbaar (/?author=, /author/, gebruikerslijst in de REST-API); categorie-, tag- en datumpagina's van WordPress naar de startpagina. Snelheid: cache wordt na het legen vanzelf opnieuw opgebouwd; WooCommerce-bestanden alleen op webshop, winkelmand, afrekenen en account; de Nederlandse startpagina komt uit de cache (doorsturen naar de taal van de bezoeker gebeurt in de browser). Niet-bestaande pagina's tonen de 404-pagina met status 404. Bij afrekenen staat de Nederlandse pakketbeschrijving niet meer onder de naam."
+  "version": "3.16.64",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/b014f6332558bb5726ac558c50c70444c3c59874/ft4a-leden.zip",
+  "notes": "/mijn-account/, /winkelmand/ en /afrekenen/ (oude links en e-mails) gaan met een 301 naar /my-account/, /cart/ en /checkout/ in plaats van naar de 404-pagina. Meer gegevens in de status van het opnieuw opbouwen van de cache. Bevat 3.16.63 (beveiliging, snelheid, 404-pagina, afrekenen)."
 }
