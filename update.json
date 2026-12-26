@@ -1,5 +1,5 @@
 {
-  "version": "3.16.61",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/496062dd4c9d15306285d8b06c26bf386aceab06/ft4a-leden.zip",
-  "notes": "Gsm: is een woord in een titel te lang voor het scherm (Geschäftsbedingungen, Jalkapalloharjoitteita …), dan wordt die titel kleiner tot het woord heel past, in plaats van het woord af te breken. Lange woorden in gewone tekst (o.a. Gegevensbeschermingsautoriteit op /privacy/) laten de pagina niet meer opzij schuiven. Bevat 3.16.60."
+  "version": "3.16.62",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/afae0ab9bbe34db36f0b15049144197227d9f713/ft4a-leden.zip",
+  "notes": "Gsm: titels met een icoon (o.a. Tegneprogrammet, Animationsmodulen in de handleiding) worden nu ook kleiner als een woord niet past, in plaats van af te breken; nauwkeuriger meten. Kleinste gsm's (tot 360 px): knoppen iets minder opvulling. Bevat 3.16.61."
 }
