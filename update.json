@@ -1,5 +1,5 @@
 {
-  "version": "3.16.43",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/14a44dab976d0b0893084e209d06a30f295a1bea/ft4a-leden.zip",
-  "notes": "Prijzen/webshop: titel van elke tabel in het vak linksboven (Trainerspakketten, Clubpakketten; alle talen); op gsm boven de tabel. Bevat ook 3.16.41 en 3.16.42."
+  "version": "3.16.44",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/06975f8a34cac1f3f9f62e8ab8d3841428af9132/ft4a-leden.zip",
+  "notes": "Venster met categorieën: genummerde stappen (1 kies categorieën, 2 bestel) en na de keuze gekleurde bestelknoppen die even oplichten. Bevat ook 3.16.41–3.16.43."
 }
