@@ -1,5 +1,5 @@
 {
-  "version": "3.16.53",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/cab7981df541e16da680e854144640d3dac89144/ft4a-leden.zip",
-  "notes": "Prijzenpagina: kortere kenmerken, elk op één lijn (alle talen). Afrekenen: de knop \"Pakket verwijderen\" staat nu in het besteloverzicht onder de naam van het pakket; het kader bovenaan is weg."
+  "version": "3.16.54",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/ad19716f364fe2e46da0c61183c85dac5155ce40/ft4a-leden.zip",
+  "notes": "Vragen en Reviews: het kader onderaan (\"Staat je vraag er niet bij?\", \"Gebruik je FT4A al?\") in de stijl van de andere kaders van de site, met een groene knop. Bevat ook 3.16.53."
 }
