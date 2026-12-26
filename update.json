@@ -1,5 +1,5 @@
 {
-  "version": "3.16.57",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/501ebe62a7963780525c1cedb66fdb4e035c65b4/ft4a-leden.zip",
-  "notes": "Nederlandse website: Instagram verwijst nu naar @ft4a_nl (voettekst, Contact, structured data)."
+  "version": "3.16.58",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/2c5d9053cfcdd73e45500d7f3f53eb97c6a33308/ft4a-leden.zip",
+  "notes": "Contact: in de lijst (WhatsApp, Facebook, Instagram, Pinterest, YouTube, Veelgestelde vragen) alleen de naam, zonder regel eronder. Bevat 3.16.57 (Instagram @ft4a_nl op de Nederlandse site)."
 }
