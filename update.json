@@ -1,5 +1,5 @@
 {
-  "version": "3.16.47",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/5c6af60cb89f53ff78d8d3facdec29e1f893cbf9/ft4a-leden.zip",
-  "notes": "Prijzen/webshop: icoon bij de titels Trainerspakketten (één trainer) en Clubpakketten (groep), met om de 4 seconden een zachte golf (niet bij \"minder beweging\")."
+  "version": "3.16.48",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/8480ca51a6c1845b07bcec406739efffe42fc6a3/ft4a-leden.zip",
+  "notes": "Prijzen/webshop: icoon naast de titel Trainerspakketten / Clubpakketten (ook in het vak linksboven); in een smal vak breekt een lang woord af met een streepje."
 }
