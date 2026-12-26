@@ -1,5 +1,5 @@
 {
-  "version": "3.16.48",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/8480ca51a6c1845b07bcec406739efffe42fc6a3/ft4a-leden.zip",
-  "notes": "Prijzen/webshop: icoon naast de titel Trainerspakketten / Clubpakketten (ook in het vak linksboven); in een smal vak breekt een lang woord af met een streepje."
+  "version": "3.16.49",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/c33eb3bc5a04e96a1217ed1bd0be9e71f6cf659e/ft4a-leden.zip",
+  "notes": "Prijzenpagina: dezelfde kolomtitels als de webshop (Software, Software + categorieën, Software + alle oefeningen), in alle talen."
 }
