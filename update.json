@@ -1,5 +1,5 @@
 {
-  "version": "3.16.55",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/7872f07f037257867a26bef3a2215882b8c9a2d3/ft4a-leden.zip",
-  "notes": "Prijzen/webshop: namen van de soorten software in hoofdletters; kenmerken en subtitels per taal zo lang mogelijk en op één lijn (vanaf 1366 px). Afrekenen: geen dubbele lijn meer boven Totaal. Bevat ook 3.16.54."
+  "version": "3.16.56",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/ab3c31d15fc0b8b647a5c3bb8318fdc5daed1565/ft4a-leden.zip",
+  "notes": "Reviews: kaarten met een eigen kleur (groen, blauw, oranje, paars), een aanhalingsteken-icoon, gekleurd landvakje en speldje; iconen bij de cijfers bovenaan. Bevat ook 3.16.55."
 }
