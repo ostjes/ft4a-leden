@@ -1,5 +1,5 @@
 {
-  "version": "3.16.54",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/ad19716f364fe2e46da0c61183c85dac5155ce40/ft4a-leden.zip",
-  "notes": "Vragen en Reviews: het kader onderaan (\"Staat je vraag er niet bij?\", \"Gebruik je FT4A al?\") in de stijl van de andere kaders van de site, met een groene knop. Bevat ook 3.16.53."
+  "version": "3.16.55",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/7872f07f037257867a26bef3a2215882b8c9a2d3/ft4a-leden.zip",
+  "notes": "Prijzen/webshop: namen van de soorten software in hoofdletters; kenmerken en subtitels per taal zo lang mogelijk en op één lijn (vanaf 1366 px). Afrekenen: geen dubbele lijn meer boven Totaal. Bevat ook 3.16.54."
 }
