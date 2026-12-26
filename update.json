@@ -1,5 +1,5 @@
 {
-  "version": "3.16.59",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/6a07f74d0b617f60a088736db9207bf9738263cb/ft4a-leden.zip",
-  "notes": "Pinterest: ft4a.com geclaimd door @ft4a_nl (meta-tag); Nederlandse voettekst en Contact linken naar pinterest.com/ft4a_nl. Bevat 3.16.58 (Contact: lijst zonder regel onder de naam) en 3.16.57."
+  "version": "3.16.60",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/4726aba2ececce6e1d77104fcde3f09c8d3a1d34/ft4a-leden.zip",
+  "notes": "Gsm: lange woorden in de grote titel (o.a. Software, AGB, Datenschutz, Privacy RU, Personvern, Finse pagina's) breken nu af in plaats van de pagina opzij te laten schuiven. Arabische Contact- en Accountpagina: verborgen veld gaf 10.000 px horizontaal scrollen, opgelost. Bevat 3.16.59 (Pinterest)."
 }
