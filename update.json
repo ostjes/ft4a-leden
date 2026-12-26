@@ -1,5 +1,5 @@
 {
-  "version": "3.16.49",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/c33eb3bc5a04e96a1217ed1bd0be9e71f6cf659e/ft4a-leden.zip",
-  "notes": "Prijzenpagina: dezelfde kolomtitels als de webshop (Software, Software + categorieën, Software + alle oefeningen), in alle talen."
+  "version": "3.16.50",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/9e3cdbdc9ff5ea7d1923563a36c2e2c11d4c33cf/ft4a-leden.zip",
+  "notes": "Prijzenpagina: twee groene regels onder elke kolomtitel (Software: tekenprogramma en animatiemodule; categorieën: kies tot 3 van de 6, ook de nieuwe oefeningen; alle oefeningen). Bevat ook 3.16.49 (titels zoals de webshop)."
 }
