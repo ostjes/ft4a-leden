@@ -1,5 +1,5 @@
 {
-  "version": "3.16.66",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/0a09f19d2b2835aabdf0f94d3783e37afedbd023/ft4a-leden.zip",
-  "notes": "Sitemaps nooit meer in WP Fastest Cache: de HTML-versie voor browsers van sitemap-paginas.xml stond in de cache en werd ook aan Google en de dagelijkse controle gegeven (\"werkt niet (code 200)\"). Bij de installatie wordt de cache geleegd. Bevat 3.16.63 t/m 3.16.65."
+  "version": "3.16.67",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/e2e8989ff24437c64d3a4be1207358280846f2ed/ft4a-leden.zip",
+  "notes": "Leden: levenslang (50 jaar) staat apart (eigen tab, teller en CSV); \"Alle\" toont nu alle leden zonder levenslang. Opruimen: nooit meer clubkopers, wie de laatste 30 dagen actief was of iets bestelde, wie een betaalde bestelling in behandeling heeft, of wie zonder pakket toch betaalde; die staan op FT4A → Opruimen bij \"Beschermd\". Bevat 3.16.66."
 }
