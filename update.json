@@ -1,5 +1,5 @@
 {
-  "version": "3.16.67",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/e2e8989ff24437c64d3a4be1207358280846f2ed/ft4a-leden.zip",
-  "notes": "Leden: levenslang (50 jaar) staat apart (eigen tab, teller en CSV); \"Alle\" toont nu alle leden zonder levenslang. Opruimen: nooit meer clubkopers, wie de laatste 30 dagen actief was of iets bestelde, wie een betaalde bestelling in behandeling heeft, of wie zonder pakket toch betaalde; die staan op FT4A → Opruimen bij \"Beschermd\". Bevat 3.16.66."
+  "version": "3.16.68",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/655a4bc6fc2d6c7e0fa2ec8eea706164e796b956/ft4a-leden.zip",
+  "notes": "TikTok (@ft4a_nl) in de Nederlandse voettekst en op de Nederlandse pagina Contact (na Pinterest, eenmalige migratie ft4a_tt_nl_v1), en in de structured data. Bevat 3.16.67."
 }
