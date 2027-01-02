@@ -1,5 +1,5 @@
 {
-  "version": "3.16.68",
-  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/655a4bc6fc2d6c7e0fa2ec8eea706164e796b956/ft4a-leden.zip",
-  "notes": "TikTok (@ft4a_nl) in de Nederlandse voettekst en op de Nederlandse pagina Contact (na Pinterest, eenmalige migratie ft4a_tt_nl_v1), en in de structured data. Bevat 3.16.67."
+  "version": "3.16.69",
+  "package": "https://raw.githubusercontent.com/ostjes/ft4a-leden/01c4f48a049043ab2ffe241373dc73040771fdba/ft4a-leden.zip",
+  "notes": "Pinterest-media: kopieert de video's en covers (508 bestanden, ±1,3 GB) van de branch pinterest-media naar wp-content/uploads/ft4a-pin/, zodat Pinterest ze als video/mp4 van ft4a.com kan ophalen. Status: GET /wp-json/ft4a/v1/pinmedia. Bevat 3.16.68."
 }
